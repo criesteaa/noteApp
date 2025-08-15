@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "noteApp",
+    "slug": "noteApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "'extra": {
+      "supabaseUrl": "https://qrqxsypaobjdmddkqphl.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFycXhzeXBhb2JqZG1kZGtxcGhsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTUwNTk0OTUsImV4cCI6MjA3MDYzNTQ5NX0.JMZKNtTEfcdrJesM-MB4rwD_OBx1yO_SDVpUmVCpqrw"
+    },
+
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
